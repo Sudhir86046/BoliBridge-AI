@@ -1,0 +1,69 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# Model weights and datasets
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+*.model
+datasets/
+model-lab/
+xtts_training_data/
+dataset_arabic/
+upload_ready/
+
+# Backups and databases
+backups/
+*.dump
+*.sql
+*.sqlite
+*.db
+
+# Audio and generated files
+*.wav
+*.mp3
+*.flac
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local backup files
+*.bak
+*.before-*
+nav-fix-backup/
+
+
+# Local backup files
+*.bak
+*.before-*
+nav-fix-backup/
+
+# Unused dashboard copies inside backend
+backend/src/
+
